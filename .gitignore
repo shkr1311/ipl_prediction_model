@@ -37,7 +37,6 @@ artifacts/reports/
 
 # Large local datasets
 IPL.csv
-IPL_Mini_Auction_2026.csv
 *.parquet
 *.feather
 *.sqlite
