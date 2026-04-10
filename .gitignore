@@ -1,4 +1,4 @@
-﻿# Python
+# Python
 __pycache__/
 *.py[cod]
 *.pyd
@@ -31,16 +31,15 @@ dist/
 .DS_Store
 Thumbs.db
 
-# Project artifacts
-artifacts/
+# Project cache (keep artifacts/models/ for deployment)
+artifacts/cache/
+artifacts/reports/
 
 # Large local datasets
 IPL.csv
 IPL_Mini_Auction_2026.csv
 *.parquet
 *.feather
-*.pkl
-*.joblib
 *.sqlite
 *.db
 

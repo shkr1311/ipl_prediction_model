@@ -1,0 +1,40 @@
+{
+  "best_model_name": "xgboost",
+  "metrics": {
+    "logistic_regression": {
+      "accuracy": 0.7537154989384289,
+      "roc_auc": 0.8290336338368378,
+      "log_loss": 0.5421620953554652,
+      "brier_score": 0.17421439359769522
+    },
+    "xgboost": {
+      "accuracy": 0.760767364270549,
+      "roc_auc": 0.8393347573798174,
+      "log_loss": 0.5171690216831641,
+      "brier_score": 0.1688569337129593
+    }
+  },
+  "feature_columns": [
+    "team_runs",
+    "team_wickets",
+    "team_balls",
+    "target_runs",
+    "runs_required",
+    "balls_remaining",
+    "wickets_remaining",
+    "current_run_rate",
+    "required_run_rate",
+    "required_run_rate_gap",
+    "pressure_index",
+    "momentum_last_6",
+    "momentum_last_12",
+    "momentum_last_2_overs",
+    "phase_powerplay",
+    "phase_middle",
+    "phase_death",
+    "batting_team",
+    "bowling_team",
+    "venue"
+  ],
+  "training_data_path": "D:\\Python_project\\ipl_prediction_model\\IPL.csv"
+}
