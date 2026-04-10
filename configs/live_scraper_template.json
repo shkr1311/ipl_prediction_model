@@ -1,0 +1,22 @@
+﻿{
+  "json_url": "https://YOUR_PROVIDER_API/live-score",
+  "html_url": "https://YOUR_PROVIDER_SITE/match-center",
+  "timeout": 15,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) ChaseIQ/1.0",
+    "Accept": "application/json, text/html;q=0.9,*/*;q=0.8"
+  },
+  "selectors": {
+    "batting_team_selector": ".batting-team-name",
+    "bowling_team_selector": ".bowling-team-name",
+    "runs_selector": ".score .runs",
+    "wickets_selector": ".score .wickets",
+    "overs_selector": ".score .overs",
+    "target_selector": ".target-score",
+    "striker_selector": ".striker .name",
+    "non_striker_selector": ".non-striker .name",
+    "bowler_selector": ".current-bowler .name",
+    "playing_xi_batting_selector": ".playing-xi-batting li",
+    "playing_xi_bowling_selector": ".playing-xi-bowling li"
+  }
+}
