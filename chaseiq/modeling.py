@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 from dataclasses import dataclass
 
@@ -73,6 +73,10 @@ def build_logistic_pipeline(
 def build_xgboost_pipeline(
     numeric_features: list[str],
     categorical_features: list[str],
+    n_estimators: int = 350,
+    max_depth: int = 5,
+    learning_rate: float = 0.05,
+    **kwargs,
 ) -> Pipeline:
     if XGBClassifier is None:
         raise ImportError(
@@ -86,9 +90,9 @@ def build_xgboost_pipeline(
             (
                 "classifier",
                 XGBClassifier(
-                    n_estimators=350,
-                    max_depth=5,
-                    learning_rate=0.05,
+                    n_estimators=n_estimators,
+                    max_depth=max_depth,
+                    learning_rate=learning_rate,
                     subsample=0.9,
                     colsample_bytree=0.85,
                     reg_alpha=0.1,

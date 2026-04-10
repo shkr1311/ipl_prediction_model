@@ -37,6 +37,7 @@ artifacts/reports/
 
 # Large local datasets
 IPL.csv
+data/cricsheet/
 *.parquet
 *.feather
 *.sqlite
